@@ -1,6 +1,13 @@
-<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>הגורילה בעיר</title><link rel="icon" href="data:,">
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>בוחרים משחק</title><link rel="icon" href="data:,">
 <style>@font-face{font-family:Secular;src:url(fonts/secular-one-hebrew-400-normal.woff2);unicode-range:U+0590-05FF}@font-face{font-family:Secular;src:url(fonts/secular-one-latin-400-normal.woff2);unicode-range:U+0000-00FF}
-html,body{margin:0;height:100%;overflow:hidden;background:#241a1a;color:#fff3e2;font:20px/1.5 Secular,sans-serif}canvas{display:block}
-#page{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:14px;padding:20px;background:linear-gradient(#0000,#1a1010b0);text-shadow:0 2px 10px #000}
-h1{font-size:clamp(40px,8vw,84px);line-height:1;margin:0;font-weight:400}p{margin:0;max-width:34em}button{font:inherit;font-size:26px;padding:12px 34px;border:0;border-radius:8px;background:#ffb25a;color:#2a1712;cursor:pointer}button:disabled{opacity:.6;cursor:default}#pc{background:#fff3e2;font-size:20px;padding:9px 24px}button:focus-visible{outline:3px solid #fff}a{color:#ffd9a8;font-size:16px}</style></head>
-<body><div id="page"><h1>הגורילה בעיר</h1><p id="say">טוען…</p><button id="vr" hidden disabled>להיכנס עם המשקפיים</button><button id="pc" disabled>לשחק במחשב</button><p id="how"></p><a href="../games/" style="font-size:20px">לכל המשחקים</a><a href="credits.html">תודות</a></div><script src="game.js?v=1798669253"></script></body></html>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#1b1412;color:#fff3e2;font:20px/1.45 Secular,sans-serif;display:flex;flex-direction:column;justify-content:center;gap:28px;padding:32px clamp(16px,4vw,56px)}
+h1{margin:0;text-align:center;font-weight:400;font-size:clamp(34px,5vw,56px);line-height:1.1}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px;width:100%;max-width:1240px;margin:0 auto}
+a{display:flex;flex-direction:column;color:inherit;text-decoration:none;background:#2a1f1b;border-radius:14px;overflow:hidden;outline:4px solid transparent;outline-offset:3px;transition:outline-color .15s}
+a:hover,a:focus-visible{outline-color:#ffb25a}img{display:block;width:100%;height:auto;aspect-ratio:11/6;object-fit:cover}
+div{padding:18px 24px 24px;display:flex;flex-direction:column;gap:8px;flex:1}h2{margin:0;font-weight:400;font-size:34px;line-height:1.15}p{margin:0;color:#dccbb9;flex:1}
+span{align-self:flex-start;margin-top:10px;background:#ffb25a;color:#2a1712;border-radius:8px;padding:10px 34px;font-size:24px}</style></head>
+<body><h1>בוחרים משחק</h1><main>
+<a href="gorilla/"><img src="kong.webp" alt="ידיים של גורילה ענקית מעל רחוב, ופיצוץ בין הבניינים" width="1000" height="545"><div><h2>הגורילה בעיר</h2><p>הולכים בעיר צפופה, מרסקים בתים ומכוניות ותופסים מטוסים ביד.</p><span>לשחק</span></div></a>
+<a href="mud/"><img src="mud.webp" alt="שלושה טרקטורונים באוויר מעל קפיצת בוץ באיצטדיון מלא" width="1000" height="545"><div><h2>בוץ!</h2><p>מרוץ טרקטורונים במסלול בוצי עם קפיצות, מול איצטדיון מלא.</p><span>לשחק</span></div></a>
+</main></body></html>
